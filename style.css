@@ -1,0 +1,12 @@
+:root { --bg: #F5F0E8; --ink: #2A2420; --soft: #5E544C; --teal: #0B6158; --card: #FFFCF7; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.6 Georgia, 'Times New Roman', serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+h1 { font-size: 2rem; margin: 0; color: var(--teal); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.4rem; }
+p, li { color: var(--soft); }
+a { color: var(--teal); }
+.card { background: var(--card); border-radius: 1rem; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+footer { margin-top: 3rem; font-size: 0.9rem; color: var(--soft); }
